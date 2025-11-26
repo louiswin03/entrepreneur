@@ -79,17 +79,20 @@ const RegisterPage = () => {
         throw authError;
       }
 
-      // 2. Créer le profil utilisateur
+      // 2. Mettre à jour le profil utilisateur (utilise upsert pour éviter les conflits)
       if (authData.user) {
         const { error: profileError } = await supabase
           .from('profiles')
-          .insert({
+          .upsert({
             id: authData.user.id,
             first_name: formData.firstName,
             last_name: formData.lastName,
             company: formData.company || null,
             position: formData.position || null,
             bio: formData.company ? `${formData.position} chez ${formData.company}` : `Entrepreneur ${formData.experience}`,
+            updated_at: new Date().toISOString()
+          }, {
+            onConflict: 'id'
           });
 
         if (profileError) {
