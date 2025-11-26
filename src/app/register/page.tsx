@@ -135,7 +135,7 @@ const RegisterPage = () => {
               <Network className="h-8 w-8 text-white" />
             </div>
             <h1 className="text-3xl font-bold text-white mb-2">Rejoins la communauté</h1>
-            <p className="text-gray-300">Crée ton profil et commence à networker dès aujourd'hui</p>
+            <p className="text-gray-300">Crée ton profil et commence à networker dès aujourd&apos;hui</p>
           </div>
 
           {/* Progress bar */}
@@ -287,7 +287,7 @@ const RegisterPage = () => {
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-gray-300 mb-2">Secteur d'activité</label>
+                <label className="block text-sm font-medium text-gray-300 mb-2">Secteur d&apos;activité</label>
                 <select
                   value={formData.sector}
                   onChange={(e) => updateFormData('sector', e.target.value)}

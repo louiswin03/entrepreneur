@@ -496,7 +496,7 @@ const ProfilePageContent = () => {
                     disabled={true} // Email ne peut pas être modifié
                     className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-gray-400 opacity-60"
                   />
-                  <p className="text-xs text-gray-500 mt-1">L'email ne peut pas être modifié</p>
+                  <p className="text-xs text-gray-500 mt-1">L&apos;email ne peut pas être modifié</p>
                 </div>
                 
                 <div>

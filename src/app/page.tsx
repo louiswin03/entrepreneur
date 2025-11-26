@@ -63,7 +63,7 @@ const EntrepreneurHomepage = () => {
             <h2 className="text-4xl font-bold text-white mb-4">
               Pourquoi EntrepreneurConnect ?
             </h2>
-            <p className="text-xl text-gray-300">Parce que l'entrepreneuriat, ça se vit mieux ensemble</p>
+            <p className="text-xl text-gray-300">Parce que l&apos;entrepreneuriat, ça se vit mieux ensemble</p>
           </div>
           
           <div className="grid md:grid-cols-3 gap-8">
@@ -83,7 +83,7 @@ const EntrepreneurHomepage = () => {
               </div>
               <h3 className="text-2xl font-bold text-white mb-4">Environnement Sécurisé</h3>
               <p className="text-gray-300 leading-relaxed">
-                Tes données et conversations sont protégées. Focus sur tes projets, on s'occupe du reste.
+                Tes données et conversations sont protégées. Focus sur tes projets, on s&apos;occupe du reste.
               </p>
             </div>
 
@@ -127,7 +127,7 @@ const EntrepreneurHomepage = () => {
               </div>
               <h3 className="text-xl font-bold text-white mb-4">Chat Professionnel</h3>
               <p className="text-gray-300 leading-relaxed">
-                Échange directement avec d'autres entrepreneurs dans un environnement business et sécurisé.
+                Échange directement avec d&apos;autres entrepreneurs dans un environnement business et sécurisé.
               </p>
             </div>
 
@@ -137,7 +137,7 @@ const EntrepreneurHomepage = () => {
               </div>
               <h3 className="text-xl font-bold text-white mb-4">Événements Exclusifs</h3>
               <p className="text-gray-300 leading-relaxed">
-                Meetups, conférences et ateliers réservés à notre communauté d'entrepreneurs vérifiés.
+                Meetups, conférences et ateliers réservés à notre communauté d&apos;entrepreneurs vérifiés.
               </p>
             </div>
 
@@ -179,7 +179,7 @@ const EntrepreneurHomepage = () => {
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-white mb-4">Ils ont trouvé leurs partenaires ici</h2>
-            <p className="text-xl text-gray-300">Des success stories qui parlent d'elles-mêmes</p>
+            <p className="text-xl text-gray-300">Des success stories qui parlent d&apos;elles-mêmes</p>
           </div>
           
           <div className="grid md:grid-cols-2 gap-8">
@@ -190,8 +190,8 @@ const EntrepreneurHomepage = () => {
                 ))}
               </div>
               <p className="text-white text-lg mb-6 italic leading-relaxed">
-                "En 3 semaines sur la plateforme, j'ai trouvé mon CTO et mon investisseur principal. 
-                Aujourd'hui on a levé 1M€ et on scale en Europe !"
+                &quot;En 3 semaines sur la plateforme, j&apos;ai trouvé mon CTO et mon investisseur principal.
+                Aujourd&apos;hui on a levé 1M€ et on scale en Europe !&quot;
               </p>
               <div className="flex items-center">
                 <div className="w-14 h-14 bg-gradient-to-r from-purple-400 to-pink-400 rounded-full flex items-center justify-center text-white font-bold mr-4 text-lg">
@@ -211,8 +211,8 @@ const EntrepreneurHomepage = () => {
                 ))}
               </div>
               <p className="text-white text-lg mb-6 italic leading-relaxed">
-                "Grâce aux événements et aux connexions de qualité, j'ai pu développer mon réseau de mentors 
-                et trouver mes premiers clients B2B."
+                &quot;Grâce aux événements et aux connexions de qualité, j&apos;ai pu développer mon réseau de mentors
+                et trouver mes premiers clients B2B.&quot;
               </p>
               <div className="flex items-center">
                 <div className="w-14 h-14 bg-gradient-to-r from-blue-400 to-cyan-400 rounded-full flex items-center justify-center text-white font-bold mr-4 text-lg">
@@ -272,10 +272,10 @@ const EntrepreneurHomepage = () => {
       <section className="py-24 px-4 bg-gradient-to-r from-purple-600/20 to-pink-600/20 backdrop-blur-sm">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-5xl font-bold text-white mb-8">
-            Ton prochain co-fondateur t'attend
+            Ton prochain co-fondateur t&apos;attend
           </h2>
           <p className="text-xl text-gray-300 mb-12 leading-relaxed">
-            Rejoins dès maintenant la communauté d'entrepreneurs la plus active de France. 
+            Rejoins dès maintenant la communauté d&apos;entrepreneurs la plus active de France.
             Ton succès commence par la bonne connexion.
           </p>
           

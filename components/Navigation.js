@@ -159,7 +159,7 @@ const Navigation = () => {
                 Connexion
               </Link>
               <Link href="/register" className="bg-gradient-to-r from-purple-600 to-pink-600 text-white px-4 py-2 rounded-lg font-semibold hover:shadow-lg transition-all">
-                S'inscrire
+                S&apos;inscrire
               </Link>
             </div>
           </div>

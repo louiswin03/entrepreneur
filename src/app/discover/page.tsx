@@ -382,7 +382,7 @@ const DiscoverPageContent = () => {
         <div className="mb-8">
           <h1 className="text-4xl font-bold text-white mb-4">Découvrir des entrepreneurs</h1>
           <p className="text-gray-300 text-lg">
-            Trouve ton prochain co-fondateur, mentor ou partenaire d'affaires
+            Trouve ton prochain co-fondateur, mentor ou partenaire d&apos;affaires
             {profile?.city && (
               <span className="text-purple-400 ml-2">• Triés par proximité depuis {profile.city}</span>
             )}

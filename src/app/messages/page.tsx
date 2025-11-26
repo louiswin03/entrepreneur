@@ -84,7 +84,7 @@ const MessagesPageContent = () => {
       });
 
       // Récupérer les messages de chaque conversation
-      for (let [conversationKey, conversation] of conversationsMap) {
+      for (const [conversationKey, conversation] of conversationsMap) {
         const { data: conversationMessages } = await supabase
           .from('messages')
           .select(`

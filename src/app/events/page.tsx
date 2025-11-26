@@ -566,7 +566,7 @@ const EventsPageContent = () => {
                   className="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-xl text-white focus:outline-none focus:ring-2 focus:ring-purple-500"
                 >
                   <option value="all" className="bg-slate-800">Toutes les dates</option>
-                  <option value="Aujourd'hui" className="bg-slate-800">Aujourd'hui</option>
+                  <option value="Aujourd'hui" className="bg-slate-800">Aujourd&apos;hui</option>
                   <option value="Cette semaine" className="bg-slate-800">Cette semaine</option>
                   <option value="Ce mois" className="bg-slate-800">Ce mois</option>
                   <option value="Mois prochain" className="bg-slate-800">Mois prochain</option>
@@ -669,7 +669,7 @@ const EventsPageContent = () => {
 
             <div className="space-y-4">
               <div>
-                <label className="block text-sm font-medium text-gray-300 mb-2">Titre de l'événement *</label>
+                <label className="block text-sm font-medium text-gray-300 mb-2">Titre de l&apos;événement *</label>
                 <input
                   type="text"
                   value={newEvent.title}
@@ -814,7 +814,7 @@ const EventsPageContent = () => {
                 ) : (
                   <Plus className="h-5 w-5 mr-2" />
                 )}
-                {creating ? 'Création...' : 'Créer l\'événement'}
+                {creating ? 'Création...' : 'Créer l&apos;événement'}
               </button>
             </div>
           </div>
